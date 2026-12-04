@@ -67,7 +67,7 @@ public class RMC_StateBrain <Estate> : MonoBehaviour where Estate : Enum
 
     //-- Triggers -- 
 
-    void OTriggerEnter(Collider other)
+    void OnTriggerEnter(Collider other)
     {
         _Current_State.OTriggerEnter(other);
     }
